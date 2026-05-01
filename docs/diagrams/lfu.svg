@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#f8f9fa"/>
+  <text x="400" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#333">LFU (Least Frequently Used) Cache</text>
+  
+  <!-- Frequency Map -->
+  <rect x="50" y="100" width="250" height="250" rx="10" fill="#e9ecef" stroke="#ced4da" stroke-width="2"/>
+  <text x="175" y="130" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#495057">Frequency Map</text>
+  
+  <!-- Frequency entries -->
+  <rect x="70" y="160" width="210" height="40" rx="5" fill="#fff" stroke="#adb5bd"/>
+  <text x="175" y="185" font-family="monospace" font-size="14" text-anchor="middle">Freq: 1 -> [Key 3]</text>
+  
+  <rect x="70" y="220" width="210" height="40" rx="5" fill="#fff" stroke="#adb5bd"/>
+  <text x="175" y="245" font-family="monospace" font-size="14" text-anchor="middle">Freq: 3 -> [Key 1, Key 2]</text>
+  
+  <path d="M 300 180 L 350 180" stroke="#adb5bd" stroke-width="2" stroke-dasharray="5,5"/>
+  <path d="M 300 240 L 350 240" stroke="#adb5bd" stroke-width="2" stroke-dasharray="5,5"/>
+
+  <!-- Frequency Lists -->
+  <rect x="380" y="100" width="370" height="250" rx="10" fill="#e9ecef" stroke="#ced4da" stroke-width="2"/>
+  <text x="565" y="130" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#495057">LinkedHashSets (LRU inside freq)</text>
+  
+  <!-- Freq 1 List -->
+  <text x="430" y="170" font-family="Arial, sans-serif" font-size="14" fill="#6c757d">List for Freq = 1</text>
+  <rect x="550" y="150" width="60" height="40" rx="5" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+  <text x="580" y="175" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">3</text>
+  
+  <path d="M 610 170 L 650 170" stroke="#dc3545" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <text x="680" y="175" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc3545">Evict LFU</text>
+  
+  <!-- Freq 3 List -->
+  <text x="430" y="230" font-family="Arial, sans-serif" font-size="14" fill="#6c757d">List for Freq = 3</text>
+  <rect x="550" y="210" width="60" height="40" rx="5" fill="#d4edda" stroke="#28a745" stroke-width="2"/>
+  <text x="580" y="235" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">1</text>
+  
+  <path d="M 610 230 L 630 230" stroke="#6c757d" stroke-width="2"/>
+  
+  <rect x="630" y="210" width="60" height="40" rx="5" fill="#d4edda" stroke="#28a745" stroke-width="2"/>
+  <text x="660" y="235" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">2</text>
+
+  <!-- Markers -->
+  <defs>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc3545"/>
+    </marker>
+  </defs>
+</svg>
